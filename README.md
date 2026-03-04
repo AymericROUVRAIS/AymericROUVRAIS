@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+I'm an **CS engineering student** at ENSSAT.
 <!--
 **AymericROUVRAIS/AymericROUVRAIS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +15,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+#### Contact
+
+- 📫 How to reach me: [aymeric.rouvrais314@gmail.com](aymeric.rouvrais314@gmail.com)
+
+### Tools and language
+Here are some tools and languages that I've learned:
